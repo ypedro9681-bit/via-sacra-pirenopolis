@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Via Sacra de Pirenópolis</title>
+  <meta name="description" content="Via Sacra de Pirenópolis, Goiás: 20 anos de fé, história e evangelização pela Paixão de Cristo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--wine:#86231e;--gold:#d1a94e;--purple:#472f63;--cream:#f7f2e9;--ink:#1d1214}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}
+    body{margin:0;color:var(--ink);background:var(--cream);font:300 16px/1.75 Poppins,sans-serif}
+    h1,h2,h3{font-family:Cinzel,serif;line-height:1.15;text-transform:uppercase}
+    h1{font-size:clamp(2.5rem,8vw,5.8rem);margin:.2rem 0}
+    h2{font-size:clamp(1.8rem,4vw,3rem);margin:.2rem 0 1.2rem}
+    a{color:var(--wine)}img{max-width:100%}
+    header{height:64px;display:flex;align-items:center;justify-content:space-between;padding:.5rem 5vw;background:rgba(247,242,233,.96);position:sticky;top:0;z-index:10;border-bottom:1px solid rgba(209,169,78,.7)}
+    .brand{display:flex;align-items:center;gap:.7rem;color:var(--ink);text-decoration:none;font-family:Cinzel;font-weight:700}
+    .brand-mark{width:38px;height:38px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--wine)}
+    nav{display:flex;gap:1.2rem}nav a{text-decoration:none;font-size:.82rem}
+    .menu{display:none;border:0;background:none;font:600 1rem Poppins}
+    .hero{min-height:82svh;padding:12vh 8vw 8vh;color:white;display:flex;flex-direction:column;justify-content:flex-end;
+      background:linear-gradient(120deg,rgba(29,18,20,.95),rgba(70,35,44,.2) 75%),radial-gradient(circle at 72% 35%,#c4a056 0 3%,transparent 3.5%),linear-gradient(145deg,#20111b 0 55%,#63251f 55% 56%,#20111b 56%)}
+    .hero p{max-width:680px;font-size:1.12rem}.hero h3{color:var(--gold);letter-spacing:.08em}
+    section{padding:5rem max(6vw,calc(50vw - 560px));scroll-margin-top:64px}
+    section.dark{background:var(--ink);color:var(--cream)}section.purple{background:var(--purple);color:white}
+    section.gold{background:var(--gold);color:var(--ink)}
+    .actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.5rem}
+    .button{display:inline-block;padding:.8rem 1.2rem;background:var(--wine);color:white;text-decoration:none;border:1px solid var(--gold);font-weight:600}
+    section.dark .button,section.purple .button{color:white}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem}
+    .card{border:1px solid rgba(209,169,78,.75);padding:1.4rem;background:rgba(255,255,255,.6)}
+    .dark .card{background:rgba(255,255,255,.04)}.purple .card{background:rgba(255,255,255,.08)}
+    .card h3{color:var(--wine);margin-top:0}.dark .card h3,.purple .card h3{color:var(--gold)}
+    .split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px,1fr));gap:3rem;align-items:center}
+    .history-line{border-left:2px solid var(--gold);padding-left:1.5rem}
+    .history-line p:first-child{font-size:1.15rem}
+    .timeline{list-style:none;padding:0;border-left:2px solid var(--gold)}
+    .timeline li{margin:1.2rem 0;padding-left:1.5rem;position:relative}
+    .timeline li:before{content:"";width:.65rem;height:.65rem;background:var(--wine);border:1px solid var(--gold);position:absolute;left:-.38rem;top:.65rem;transform:rotate(45deg)}
+    .seal{text-align:center}.seal b{display:block;font:700 clamp(7rem,20vw,12rem)/.8 Cinzel;color:var(--wine)}
+    .seal span{font-family:Cinzel;letter-spacing:.18em;text-transform:uppercase}
+    footer{padding:3rem 5vw;text-align:center;background:white}
+    .cross{font-size:2.2rem;color:var(--gold)}
+    @media(max-width:900px){nav{display:none}.menu{display:block}.menu-wrap.open nav{display:flex;position:absolute;top:64px;left:0;right:0;flex-direction:column;padding:1rem 5vw;background:var(--cream);border-bottom:1px solid var(--gold)}}
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="#inicio"><span class="brand-mark">✝</span><span>Via Sacra</span></a>
+    <div class="menu-wrap">
+      <button class="menu" type="button" aria-label="Abrir menu">Menu</button>
+      <nav>
+        <a href="#inicio">Início</a><a href="#historia">História</a><a href="#encenacao">Encenação</a>
+        <a href="#20anos">20 anos</a><a href="#participar">Participe</a><a href="#paroquia">Paróquia</a><a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <h3>20 anos de fé e evangelização</h3>
+      <h1>Via Sacra de Pirenópolis</h1>
+      <p>Uma história que nasceu pequena, cresceu com a comunidade e continua sendo construída por pessoas que acreditam na missão de anunciar a Paixão, Morte e Ressurreição de Cristo.</p>
+      <div class="actions"><a class="button" href="#historia">Conheça nossa história</a><a class="button" href="#participar">Faça parte desta missão</a></div>
+    </section>
+
+    <section id="apresentacao">
+      <div class="split">
+        <div class="history-line">
+          <p>Há histórias que não são contadas apenas por palavras. São vividas, construídas e transmitidas de geração em geração.</p>
+          <p>A Via Sacra de Pirenópolis nasceu do desejo de aproximar a comunidade da Paixão de Cristo por meio da encenação.</p>
+        </div>
+        <div><h2>Uma história de fé que continua viva</h2><p>Ao longo de duas décadas, a dedicação de jovens, voluntários e famílias transformou uma iniciativa simples em um momento marcante de fé, oração e evangelização.</p></div>
+      </div>
+    </section>
+
+    <section class="gold" id="20anos">
+      <div class="seal"><b>20</b><span>anos de fé</span></div>
+      <h2 style="text-align:center">Fé. História. Evangelização.</h2>
+      <p style="max-width:780px;margin:auto;text-align:center">Em 2026, a Via Sacra de Pirenópolis celebra duas décadas de uma caminhada construída com fé, dedicação e participação comunitária pelas ruas históricas da cidade.</p>
+    </section>
+
+    <section id="historia">
+      <h2>Nossa história</h2>
+      <div class="split">
+        <div class="history-line">
+          <p>A encenação nasceu do desejo da comunidade de reviver a Paixão de Cristo de forma próxima e emocionante durante a Semana Santa.</p>
+          <p>Era tudo mais simples: poucos jovens, poucos recursos e uma vontade enorme de contar, através da encenação, a história da Paixão de Cristo.</p>
+          <p>Com o passar dos anos, a ideia cresceu. Mais pessoas se envolveram e aquilo que começou pequeno ganhou forma.</p>
+        </div>
+        <ol class="timeline">
+          <li>Poucos jovens e poucos recursos</li><li>Primeiras vestes improvisadas</li><li>A comunidade se envolve</li>
+          <li>Figurinos planejados e produzidos especialmente</li><li>União das paróquias do Rosário e Santa Bárbara</li>
+          <li>2026: 20 anos ligados à Paróquia do Rosário</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="dark" id="encenacao">
+      <h2>A encenação</h2>
+      <p style="max-width:800px">A Via Sacra recorda o caminho de Jesus até o Calvário e convida a comunidade à oração e à reflexão. Pela encenação, moradores e visitantes percorrem as ruas históricas de Pirenópolis diante da Paixão, Morte e Ressurreição de Cristo.</p>
+      <div class="grid">
+        <article class="card"><h3>Personagens</h3><p>Os rostos da narrativa da Paixão ajudam a aproximar o público de cada cena.</p></article>
+        <article class="card"><h3>Figurinos</h3><p>Vestes planejadas e produzidas especialmente dão identidade visual à encenação.</p></article>
+        <article class="card"><h3>Bastidores</h3><p>Jantares, ações comunitárias, ensaios e trabalho voluntário tornam a missão possível.</p></article>
+      </div>
+    </section>
+
+    <section class="purple" id="participar">
+      <h2>Faça parte desta história</h2>
+      <p style="max-width:760px">A Via Sacra é construída por pessoas que colocam sua fé, seu talento e seu coração a serviço da evangelização.</p>
+      <div class="grid">
+        <article class="card"><h3>Elenco</h3><p>Atuação, expressão e oração em cada personagem.</p></article>
+        <article class="card"><h3>Produção</h3><p>Organização, figurinos, cenografia e apoio de equipe.</p></article>
+        <article class="card"><h3>Comunidade</h3><p>Ações, divulgação e presença nas celebrações.</p></article>
+      </div>
+      <div class="actions"><a class="button" href="mailto:contato@viasacrapirenopolis.com.br">Quero participar</a></div>
+    </section>
+
+    <section id="paroquia">
+      <h2>Paróquia Nossa Senhora do Rosário</h2>
+      <p>A Via Sacra também é fruto de comunhão com a Igreja. Em 2026, segue ligada à Paróquia Nossa Senhora do Rosário, dando continuidade à missão de anunciar a Paixão, Morte e Ressurreição de Cristo.</p>
+      <p>A experiência comunitária é marcada pelo trabalho conjunto das paróquias, pela gratidão às pessoas que acolheram o projeto e pelo compromisso de anunciar a fé em Pirenópolis.</p>
+    </section>
+
+    <section class="dark" id="contato">
+      <h2>Contato</h2>
+      <p>Entre em contato com a coordenação da Via Sacra para informações sobre participação, agenda e ações comunitárias.</p>
+      <div class="actions"><a class="button" href="mailto:contato@viasacrapirenopolis.com.br">Enviar e-mail</a></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="cross">✝</div>
+    <strong>Via Sacra de Pirenópolis</strong>
+    <p>Pirenópolis, Goiás · Paróquia Nossa Senhora do Rosário</p>
+  </footer>
+
+  <script>
+    const menu=document.querySelector(".menu"),wrap=document.querySelector(".menu-wrap");
+    menu.addEventListener("click",()=>wrap.classList.toggle("open"));
+    document.querySelectorAll("nav a").forEach(a=>a.addEventListener("click",()=>wrap.classList.remove("open")));
+  </script>
+</body>
+</html>
